@@ -45,7 +45,6 @@ const addPost = async (req,res) =>{
             title, description, link, image:req.file.filename, createdBy : req.user.id
         })
         return res.json(newPost)
-       
     }catch(err){
         return res.status(404).json({message:"Error"})
     }
